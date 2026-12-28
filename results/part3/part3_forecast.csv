@@ -1,0 +1,4 @@
+Detector / Traffic,Test PR-AUC,Alerts / 10k inputs,False alarms / 10k neg,Test (TP/FP/FN/TN)
+"URL CNN — Unseen domains (Part 1 test mix, 42.38% phish)",0.9988,4219.6,1.5,14893/3/67/20339
+HDFS LSTM — All test mix (2.93% anomaly),0.9937,291.1,2.7,649/6/10/21835
+HDFS LSTM — Unseen sequences only (19.34% anomaly),0.9741,1887.5,87.2,155/6/10/682

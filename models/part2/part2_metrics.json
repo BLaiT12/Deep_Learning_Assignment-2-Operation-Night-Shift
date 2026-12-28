@@ -1,0 +1,82 @@
+{
+  "seed": 42,
+  "L": 28,
+  "trainable_params": 21537,
+  "best_epoch": 10,
+  "best_val_pr_auc_lstm": 0.9841851637799829,
+  "best_thr_lstm": 0.7100000000000002,
+  "val_pr_auc_base": 0.9776838160254885,
+  "best_thr_base": 0.25000000000000006,
+  "order_test_orig_pr_auc": 0.9937287547918873,
+  "order_test_shuffled_pr_auc": 0.047842592741308844,
+  "order_test_delta_pr_auc": -0.9458861620505784,
+  "order_test_rel_change_pct": -95.18554811757176,
+  "test_table": [
+    {
+      "Model": "Count LogReg",
+      "Subset": "All test",
+      "Blocks": 22500,
+      "Thr": 0.25,
+      "PR-AUC": 0.9693,
+      "F1": 0.9843,
+      "Precision": 0.9691,
+      "Recall": 1.0,
+      "FPR": 0.001
+    },
+    {
+      "Model": "Count LogReg",
+      "Subset": "Seen sequences",
+      "Blocks": 21647,
+      "Thr": 0.25,
+      "PR-AUC": 0.9923,
+      "F1": 0.998,
+      "Precision": 0.996,
+      "Recall": 1.0,
+      "FPR": 0.0001
+    },
+    {
+      "Model": "Count LogReg",
+      "Subset": "Unseen sequences",
+      "Blocks": 853,
+      "Thr": 0.25,
+      "PR-AUC": 0.9161,
+      "F1": 0.9456,
+      "Precision": 0.8967,
+      "Recall": 1.0,
+      "FPR": 0.0276
+    },
+    {
+      "Model": "LSTM (packed)",
+      "Subset": "All test",
+      "Blocks": 22500,
+      "Thr": 0.71,
+      "PR-AUC": 0.9937,
+      "F1": 0.9878,
+      "Precision": 0.9908,
+      "Recall": 0.9848,
+      "FPR": 0.0003
+    },
+    {
+      "Model": "LSTM (packed)",
+      "Subset": "Seen sequences",
+      "Blocks": 21647,
+      "Thr": 0.71,
+      "PR-AUC": 1.0,
+      "F1": 1.0,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "FPR": 0.0
+    },
+    {
+      "Model": "LSTM (packed)",
+      "Subset": "Unseen sequences",
+      "Blocks": 853,
+      "Thr": 0.71,
+      "PR-AUC": 0.9741,
+      "F1": 0.9509,
+      "Precision": 0.9627,
+      "Recall": 0.9394,
+      "FPR": 0.0087
+    }
+  ]
+}

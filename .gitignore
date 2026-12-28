@@ -1,0 +1,15 @@
+# Datasets (never commit raw datasets)
+preprocessed/
+*.npz
+PhiUSIIL_Phishing_URL_Dataset.csv
+
+# Large regenerable caches / IDE / OS files
+*.joblib
+!models/part2/hdfs_count_baseline.joblib
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

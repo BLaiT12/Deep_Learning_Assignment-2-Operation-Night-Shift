@@ -1,0 +1,11 @@
+url,intent,technique
+https://www.discord.org.ua.test?redirect=login,phishing,query_parameter_mutation
+https://www.renatika.com.test?section=secure,phishing,query_parameter_mutation
+https://www.faewood.com.test?view=signin,phishing,query_parameter_mutation
+https://www.frjcohsa.com.test?mode=verify,phishing,query_parameter_mutation
+https://www.thenaijatimes.com.test?step=identity,phishing,query_parameter_mutation
+https://www.library.example/catalogue/,legitimate,HTTPS and www
+https://staff.portal.test/help/sign-in,legitimate,Nested subdomain
+https://archive.example/collections/2024/local-history/records/community-events-and-exhibitions,legitimate,Long resource path
+https://forms.example/session/start?next=%2Fprojects%2Foverview,legitimate,Encoded return path
+http://bibliothèque.example/horaires,legitimate,Internationalized name
