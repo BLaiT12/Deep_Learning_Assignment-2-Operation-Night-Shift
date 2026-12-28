@@ -1,0 +1,12 @@
+{
+  "cnn": {
+    "threshold": 0.5580300688743591,
+    "validation_f1": 0.9978633181026265
+  },
+  "tfidf": {
+    "threshold": 0.090027300048464,
+    "validation_f1": 0.9971405094494659,
+    "url_format": "Original",
+    "C": 10
+  }
+}

@@ -1,0 +1,7 @@
+URL format,C,Validation PR-AUC,Best for format,Selected
+Original,0.1,0.9984554487507226,False,False
+Original,1.0,0.9988520277869088,False,False
+Original,10.0,0.9990909201193235,True,True
+Normalized,0.1,0.9258861989098889,False,False
+Normalized,1.0,0.9442167766103238,False,False
+Normalized,10.0,0.9466558647337338,True,False

@@ -1,0 +1,11 @@
+url,intent,technique,score,prediction,fooled,source_basis,threshold_used
+https://www.discord.org.ua.test?redirect=login,phishing,query_parameter_mutation,0.0222369637,legitimate,True,Synthetic .test mutation of phishing-labeled test sample: https://www.discord.org.ua,0.5580300689
+https://www.renatika.com.test?section=secure,phishing,query_parameter_mutation,0.0401361845,legitimate,True,Synthetic .test mutation of phishing-labeled test sample: https://www.renatika.com,0.5580300689
+https://www.faewood.com.test?view=signin,phishing,query_parameter_mutation,0.0548446737,legitimate,True,Synthetic .test mutation of phishing-labeled test sample: https://www.faewood.com,0.5580300689
+https://www.frjcohsa.com.test?mode=verify,phishing,query_parameter_mutation,0.0522665940,legitimate,True,Synthetic .test mutation of phishing-labeled test sample: https://www.frjcohsa.com,0.5580300689
+https://www.thenaijatimes.com.test?step=identity,phishing,query_parameter_mutation,0.0932175964,legitimate,True,Synthetic .test mutation of phishing-labeled test sample: https://www.thenaijatimes.com,0.5580300689
+https://www.library.example/catalogue/,legitimate,HTTPS and www,0.9997931000,phishing,True,Existing synthetic legitimate-intent candidate from project Red Team evaluation,0.5580300689
+https://staff.portal.test/help/sign-in,legitimate,Nested subdomain,1.0000000000,phishing,True,Existing synthetic legitimate-intent candidate from project Red Team evaluation,0.5580300689
+https://archive.example/collections/2024/local-history/records/community-events-and-exhibitions,legitimate,Long resource path,1.0000000000,phishing,True,Existing synthetic legitimate-intent candidate from project Red Team evaluation,0.5580300689
+https://forms.example/session/start?next=%2Fprojects%2Foverview,legitimate,Encoded return path,1.0000000000,phishing,True,Existing synthetic legitimate-intent candidate from project Red Team evaluation,0.5580300689
+http://bibliothèque.example/horaires,legitimate,Internationalized name,1.0000000000,phishing,True,Existing synthetic legitimate-intent candidate from project Red Team evaluation,0.5580300689

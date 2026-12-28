@@ -1,0 +1,23 @@
+{
+  "architecture": {
+    "vocab_size": 67,
+    "embedding_dim": 32,
+    "channels": 128,
+    "kernel_size": 5,
+    "dropout": 0.3
+  },
+  "max_length": 73,
+  "train_length_p95": 73.0,
+  "pad_id": 0,
+  "unknown_id": 1,
+  "pos_weight": 1.3322025273513698,
+  "batch_size": 256,
+  "learning_rate": 0.001,
+  "epochs_run": 10,
+  "patience": 2,
+  "best_epoch": 8,
+  "validation_pr_auc": 0.9992362627900253,
+  "trainable_parameters": 22881,
+  "seed": 42,
+  "device": "cpu"
+}

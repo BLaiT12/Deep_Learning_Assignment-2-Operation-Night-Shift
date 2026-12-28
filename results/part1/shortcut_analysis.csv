@@ -1,0 +1,4 @@
+Characteristic,Raw ROC-AUC,Separation strength,Direction
+WWW usage,0.20727128634404873,0.7927287136559513,Higher values are associated with legitimate URLs
+HTTPS usage,0.24367724998761703,0.756322750012383,Higher values are associated with legitimate URLs
+URL length,0.721753120295374,0.721753120295374,Higher values are associated with phishing
